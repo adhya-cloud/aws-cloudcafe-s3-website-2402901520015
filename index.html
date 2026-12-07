@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d0b">
+  <meta name="description" content="CloudCafé — thoughtfully brewed coffee, slow mornings, and warm moments.">
+  <title>CloudCafé — Brewed for the Moment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="loader" aria-hidden="true"><div class="loader-mark">C<span>.</span></div><div class="loader-line"><i></i></div><p>PREPARING SOMETHING GOOD</p></div>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="CloudCafé home"><span class="brand-icon">C</span><span>cloud<span class="brand-gold">café</span><small>COFFEE · CULTURE · COMMUNITY</small></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#story">Our story</a><a href="#menu">The menu</a><a href="#experience">The experience</a><a href="#visit">Find us</a>
+      <a class="nav-cta" href="#menu">Explore menu <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Freshly brewed coffee in a moody café"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal"><span></span> YOUR DAILY PAUSE, PERFECTED</p>
+        <h1 class="reveal">Good things<br>take <em>their time.</em></h1>
+        <p class="hero-copy reveal">A little warmth. A little wonder. And a cup of coffee made just the way your moment deserves.</p>
+        <div class="hero-actions reveal"><a class="button button-gold" href="#menu">Discover the menu <span>↗</span></a><a class="text-link" href="#story"><span class="play-icon">↓</span> Get to know us</a></div>
+      </div>
+      <div class="hero-note"><span>EST. WITH LOVE</span><b>01 / 04</b></div>
+      <div class="hero-scroll">SCROLL TO SLOW DOWN <span></span></div>
+      <div class="hero-stamp"><span>BREWED<br>WITH INTENTION</span><b>✳</b></div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="section-kicker reveal">01 — A PLACE TO PAUSE</div>
+      <div class="intro-grid">
+        <h2 class="section-title reveal">Not just coffee.<br><em>A feeling.</em></h2>
+        <div class="intro-copy reveal"><p class="large-copy">We believe the best moments aren't rushed. They're poured slowly, shared freely, and remembered long after the last sip.</p><p>CloudCafé is your corner of calm in a world that rarely sits still. Thoughtful beans, familiar faces, and small rituals that make an ordinary day feel a little more extraordinary.</p><a class="under-link" href="#experience">The CloudCafé way <span>↗</span></a></div>
+      </div>
+      <div class="intro-photo reveal"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1600&q=85" alt="Barista carefully preparing coffee"><div class="photo-caption"><span>MADE SLOWLY, SERVED WARMLY</span><span>✳</span></div></div>
+      <div class="floating-word" aria-hidden="true">SLOW</div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="menu-top"><div><div class="section-kicker reveal">02 — THE GOOD STUFF</div><h2 class="section-title reveal">A menu worth<br><em>lingering over.</em></h2></div><p class="menu-intro reveal">From first-light espresso to the afternoon's little indulgence. Find your new favourite.</p></div>
+      <div class="menu-toolbar reveal"><div class="filters" role="group" aria-label="Filter menu"><button class="filter active" data-filter="all">Everything</button><button class="filter" data-filter="coffee">Coffee</button><button class="filter" data-filter="signature">Signature</button><button class="filter" data-filter="bites">Little bites</button></div><span class="menu-count">MADE FRESH, ALWAYS</span></div>
+      <div class="menu-grid">
+        <article class="menu-card reveal" data-category="coffee"><div class="menu-image"><img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=900&q=85" alt="Espresso in a ceramic cup"><span class="item-number">01</span><span class="item-tag">THE CLASSIC</span></div><div class="menu-info"><div><h3>Velvet Espresso</h3><p>Rich, balanced, beautifully simple.</p></div><strong>₹160</strong></div><button class="add-item" data-name="Velvet Espresso" data-price="160">Add to your moment <span>+</span></button></article>
+        <article class="menu-card reveal" data-category="signature"><div class="menu-image"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85" alt="Iced latte with creamy milk"><span class="item-number">02</span><span class="item-tag">HOUSE FAVOURITE</span></div><div class="menu-info"><div><h3>Cloud Nine Latte</h3><p>Silky milk, double shot, soft clouds.</p></div><strong>₹240</strong></div><button class="add-item" data-name="Cloud Nine Latte" data-price="240">Add to your moment <span>+</span></button></article>
+        <article class="menu-card reveal" data-category="coffee"><div class="menu-image"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=85" alt="Pour over coffee being brewed"><span class="item-number">03</span><span class="item-tag">SLOW BREW</span></div><div class="menu-info"><div><h3>Golden Hour Pour-over</h3><p>Floral notes, bright finish, no rush.</p></div><strong>₹220</strong></div><button class="add-item" data-name="Golden Hour Pour-over" data-price="220">Add to your moment <span>+</span></button></article>
+        <article class="menu-card reveal" data-category="signature"><div class="menu-image"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=85" alt="Cold coffee served over ice"><span class="item-number">04</span><span class="item-tag">CHILLED & CHILL</span></div><div class="menu-info"><div><h3>Midnight Mocha</h3><p>Dark chocolate meets a cool espresso.</p></div><strong>₹260</strong></div><button class="add-item" data-name="Midnight Mocha" data-price="260">Add to your moment <span>+</span></button></article>
+        <article class="menu-card reveal" data-category="bites"><div class="menu-image"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" alt="Freshly baked croissants"><span class="item-number">05</span><span class="item-tag">FRESH FROM THE OVEN</span></div><div class="menu-info"><div><h3>Butter & Flake Croissant</h3><p>Golden layers. A little bit of magic.</p></div><strong>₹190</strong></div><button class="add-item" data-name="Butter & Flake Croissant" data-price="190">Add to your moment <span>+</span></button></article>
+        <article class="menu-card reveal" data-category="bites"><div class="menu-image"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Rich chocolate cake"><span class="item-number">06</span><span class="item-tag">A LITTLE INDULGENCE</span></div><div class="menu-info"><div><h3>Dark Matter Brownie</h3><p>Deep cocoa, soft centre, pure joy.</p></div><strong>₹210</strong></div><button class="add-item" data-name="Dark Matter Brownie" data-price="210">Add to your moment <span>+</span></button></article>
+      </div>
+      <div class="menu-foot reveal"><span>GOOD COFFEE. GOOD COMPANY. NO SHORTCUTS.</span><a href="#visit" class="under-link">Come taste the difference <span>↗</span></a></div>
+    </section>
+
+    <section class="manifesto" id="experience">
+      <div class="manifesto-image"></div><div class="manifesto-overlay"></div>
+      <div class="manifesto-content section-pad"><div class="section-kicker reveal">03 — THE CLOUDCafé PROMISE</div><p class="manifesto-quote reveal">“Make room for<br><em>the little things.</em>”</p><div class="manifesto-bottom reveal"><p>Ethically sourced beans. Carefully crafted cups. A space that feels like exhaling. That's our kind of everyday luxury.</p><a class="button button-outline" href="#visit">Find your corner <span>↗</span></a></div></div>
+      <div class="manifesto-seal">GOOD<br>VIBES<br>ONLY <span>✳</span></div>
+    </section>
+
+    <section class="details section-pad">
+      <div class="section-kicker reveal">04 — THE DETAILS MATTER</div>
+      <div class="detail-grid">
+        <div class="detail-card reveal"><span class="detail-icon">✳</span><h3>Thoughtful<br>by nature.</h3><p>We choose quality ingredients and work with people who care about where they come from.</p></div>
+        <div class="detail-card reveal"><span class="detail-icon">☼</span><h3>Time well<br>spent.</h3><p>Stay for one cup or the whole afternoon. There's no clock on a good conversation.</p></div>
+        <div class="detail-card reveal"><span class="detail-icon">♡</span><h3>Made for<br>everyone.</h3><p>Come as you are. Bring your people, your book, or just a little time for yourself.</p></div>
+      </div>
+    </section>
+
+    <section class="visit section-pad" id="visit">
+      <div class="visit-left"><div class="section-kicker reveal">05 — YOUR TABLE IS WAITING</div><h2 class="section-title reveal">Come on in.<br><em>Stay a while.</em></h2><p class="visit-copy reveal">Your next favourite corner is closer than you think. Drop by for a cup, a catch-up, or a moment to yourself.</p><div class="visit-actions reveal"><a class="button button-gold" href="mailto:hello@cloudcafe.example">Say hello <span>↗</span></a><a class="under-link" href="#top">Back to top ↑</a></div></div>
+      <div class="visit-card reveal"><div class="visit-card-top"><span>THE CLOUDCafé CORNER</span><span>✳</span></div><div class="visit-card-body"><h3>Find us<br><em>where you are.</em></h3><p>Add your café address and phone number here before submitting.</p><div class="visit-row"><span>MON – FRI</span><b>8:00 AM — 9:00 PM</b></div><div class="visit-row"><span>SAT – SUN</span><b>9:00 AM — 10:00 PM</b></div><div class="visit-row"><span>EMAIL</span><b>hello@cloudcafe.example</b></div></div><div class="visit-card-bottom">GOOD COFFEE IS ALWAYS A GOOD IDEA.</div></div>
+    </section>
+
+    <section class="newsletter section-pad"><div class="newsletter-inner reveal"><div><div class="section-kicker">A NOTE FROM US</div><h2>Stay in the <em>loop.</em></h2><p>New brews, little events, and good things coming your way.</p></div><form class="newsletter-form"><label class="sr-only" for="email">Your email address</label><input id="email" type="email" placeholder="Your email address" required><button type="submit" aria-label="Subscribe">↗</button></form><small class="newsletter-note">DEMO FORM — CONNECT A BACKEND TO COLLECT SUBSCRIPTIONS.</small></div></section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-icon">C</span><span>cloud<span class="brand-gold">café</span><small>COFFEE · CULTURE · COMMUNITY</small></span></a>
+    <p class="footer-line">Take a breath. Take a sip. Take your time.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> CLOUDCAFÉ. BREWED WITH INTENTION.</span><span>DESIGNED FOR YOUR NEXT GOOD MOMENT.</span><span>YOUR NAME · YOUR ROLL NUMBER</span></div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <button class="back-top" aria-label="Back to top">↑</button>
+</body>
+</html>
