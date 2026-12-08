@@ -40,3 +40,5 @@ S3 website hosting uses its website endpoint, which is HTTP. This package is for
 - Café contact details and hours
 - AWS bucket name and live website endpoint after deployment
 - Required project screenshots and architecture/documentation deliverables
+live link
+(open cloudcafe)(http://cloudcafe-site-2402901520015.s3-website.ap-south-1.amazonaws.com)
